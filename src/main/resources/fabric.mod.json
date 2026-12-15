@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "tooltipfix",
-  "version": "1.1.1-1.21",
+  "version": "${version}",
   "name": "ToolTip Fix",
   "description": "Fixes ToolTips from running off the screen",
   "authors": [
@@ -21,7 +21,9 @@
     }
   ],
   "depends": {
-    "fabricloader": ">=0.15.11",
-    "fabric": "*"
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.4",
+    "java": ">=25"
   }
 }
